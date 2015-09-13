@@ -50,6 +50,7 @@ apt-get install git -y
 git clone --recursive https://github.com/zabirauf/icsharp.git
 cd  icsharp
 bash ./build.sh       
+```
 
 #RUN JUPYTER
 
