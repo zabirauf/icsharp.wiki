@@ -42,7 +42,7 @@ conda update jupyter    (Works for first install, and also for upgrade)
 ```
 
 
-#COMPILE ICSHARP 
+#Compilee ICSharp 
 
 checkout with sumodules:
 ```
@@ -52,13 +52,13 @@ cd  icsharp
 bash ./build.sh       
 ```
 
-#RUN JUPYTER
+#Run ICSharp Kernel in Jupyter Notebook
 
 Exchange the ip for your server ip, and change the directory before iCSharp.Kernel.exe
 
 ``jupyter notebook --KernelManager.kernel_cmd="['mono', '/usr/local/bin/myjupytertest/icsharp/Kernel/bin/Release/iCSharp.Kernel.exe', '{connection_file}']" --Session.key='' --Session.keyfile=''  --ip=10.1.9.5  --MappingKernelManager.default_kernel_name='icsharp'
 
-
+Notes: Obmitting the paramter default_kernel_name will prevent accessing any variables in the notebook. 
 
 
 
