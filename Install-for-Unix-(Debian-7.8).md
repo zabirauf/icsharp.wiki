@@ -40,7 +40,6 @@ bash Anaconda-2.3.0-Linux-x86_64.sh
 conda update jupyter    (Works for first install, and also for upgrade)
 ```
 
-
 #Compile ICSharp 
 
 ```
@@ -51,21 +50,14 @@ cd icsharp
 bash ./build.sh       
 ```
 
-
-
-#Run c# in Jupyter Notebook
+# Run C# in Jupyter Notebook
 
 Exchange the ip for your server ip, and change the directory before iCSharp.Kernel.exe
 
 ```
-jupyter notebook --KernelManager.kernel_cmd="['mono', '/usr/local/bin/myjupytertest/icsharp/Kernel/bin/Release/iCSharp.Kernel.exe', '{connection_file}']" --Session.key='' --Session.keyfile=''  --ip=10.1.9.5  --MappingKernelManager.default_kernel_name='icsharp'
+jupyter notebook --KernelManager.kernel_cmd="['mono', '/usr/local/bin/myjupytertest/icsharp/Kernel/bin/Release/iCSharp.Kernel.exe', '{connection_file}']"  --ip=10.1.9.5  --MappingKernelManager.default_kernel_name='icsharp'
 ```
 
 Notes:
-* Obmitting the paramter default_kernel_name will prevent accessing any variables in the notebook. 
-* Obmitting Session Key or keyfile will render the kernel unuseable, as it currently does not yet support Message Signing.
+* Omitting the parameter default_kernel_name will prevent accessing any variables in the notebook. 
 * The Kernel incorrectly appears as Python2.
-
-
-
-
