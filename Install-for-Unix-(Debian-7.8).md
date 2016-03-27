@@ -47,14 +47,7 @@ conda update jupyter    (Works for first install, and also for upgrade)
 apt-get install git -y
 #checkout with submodules:
 git clone --recursive https://github.com/zabirauf/icsharp.git
-# first build the scriptCS dependency
-# if this is not built FIRST, then there are will be thousands of errors because
-# ScriptCS.Contracts related to StyleCop reference that cannot be resolved when it
-# is built only from the icsharp build proejct.
-cd icsharp/Kernel
-bash ./build.sh
-# second build icsharp 
-cd  ..
+cd icsharp
 bash ./build.sh       
 ```
 
