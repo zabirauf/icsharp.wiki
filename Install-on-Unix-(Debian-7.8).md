@@ -61,3 +61,10 @@ jupyter notebook --KernelManager.kernel_cmd="['mono', '/usr/local/bin/myjupytert
 Notes:
 * Omitting the parameter default_kernel_name will prevent accessing any variables in the notebook. 
 * The Kernel incorrectly appears as Python2.
+
+# Adding kernel specification to Jupyter
+
+The Jupyter kernel specifications now live in `kernel-spec/kernel.json`. You will need to modify `kernel-spec/kernel.json` to contain the correct `<INSTALL PATH>`.
+
+Run the following to install the kernel specification and then it should show up in your current Jupyter notebook instance.
+```jupyter-kernelspec install kernel-spec```
