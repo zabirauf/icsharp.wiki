@@ -40,7 +40,7 @@ bash Anaconda-2.3.0-Linux-x86_64.sh
 conda update jupyter    (Works for first install, and also for upgrade)
 ```
 
-#Compile ICSharp 
+# Compile ICSharp 
 
 ```
 apt-get install git -y
