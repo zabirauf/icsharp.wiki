@@ -12,7 +12,7 @@ Follow the [instructions](https://git-scm.com/download/mac) to install Git on Ma
 #checkout with submodules:
 git clone --recursive https://github.com/zabirauf/icsharp.git
 cd icsharp
-bash ./build.sh       
+bash ./build.sh brew   
 ```
 
 # Run C# in Jupyter Notebook
