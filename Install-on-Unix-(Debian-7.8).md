@@ -47,7 +47,7 @@ apt-get install git -y
 #checkout with submodules:
 git clone --recursive https://github.com/zabirauf/icsharp.git
 cd icsharp
-bash ./build.sh       
+bash ./build.sh brew
 ```
 
 # Run C# in Jupyter Notebook
