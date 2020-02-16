@@ -9,10 +9,14 @@
 
 Get the sources from Github (including submodules):
 
-    git clone --recursive https://github.com/zabirauf/icsharp
+`    git clone --recursive https://github.com/zabirauf/icsharp`
 
-Open the solution `iCSharp.sln` in Visual Studio.
-Switch the configuration to Release. Build the Solution.
+Navigate to the engine folder, and open ScriptCS.sln in VS.
+
+Change to Release from debug, Clean and rebuild solution (right click solution in solution explorer and rebuild twice works too).
+
+Close VS and go back to root and open iCSharp.sln, switch the configuration to Release. Rebuild the solution.
+
 
 ## Add ICsharp to the kernel list.
 Open the file `kernel-spec/kernel.json`.
